@@ -1,5 +1,7 @@
 # ContactLint MCP Server (`contactlint-mcp`)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-zksyncer-contactlint-eb1e28bf/badge.svg)](https://www.tensorblock.co/mcp/servers/github-zksyncer-contactlint-eb1e28bf)
+
 ContactLint checks email addresses and phone numbers before your AI agent saves or uses them. You can run it as a **local stdio MCP server** (`contactlint-mcp`, reading `CONTACTLINT_API_KEY` from the environment) or connect directly to the **hosted Streamable HTTP endpoint** (`https://contactlint.com/mcp`).
 
 - Local stdio binary: `contactlint-mcp` (`./bin/contactlint-mcp.mjs`)
